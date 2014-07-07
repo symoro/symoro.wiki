@@ -48,7 +48,7 @@ links to go about installing the dependencies.
     + [sympy][lk:sympydl]
     + [numpy][lk:numpydl]
     + [wxPython][lk:wxdl]
-    + [PyOpenGl][lk:pyopengldl]
+    + [PyOpenGL][lk:pyopengldl]
 
 2. See [MSDN][lk:mspath] for details on how to add the relevant Python
 folders to the `PATH` environment variable in Windows.
@@ -83,7 +83,7 @@ Please see [README][lk:readme] for contact details.
 [lk:sympydl]: http://docs.sympy.org/latest/install.html
 [lk:numpydl]: http://www.scipy.org/scipylib/download.html
 [lk:wxdl]: http://www.wxpython.org/download.php#msw
-[lk:pyopengl]: https://pypi.python.org/pypi/PyOpenGL
+[lk:pyopengldl]: https://pypi.python.org/pypi/PyOpenGL
 [lk:mspath]: http://msdn.microsoft.com/en-us/library/office/ee537574(v=office.14).aspx
 [lk:readme]: https://github.com/symoro/symoro/blob/master/README.md
 
