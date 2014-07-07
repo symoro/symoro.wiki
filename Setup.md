@@ -14,51 +14,57 @@ with other versions of `sympy` are yet to be successful.*
 
 ## Linux
 1. Install the dependencies from your package manager or otherwise.
+
 2. Obtain the source code by cloning the repository from
 `git clone https://github.com/symoro/symoro.git`
+
 3. Alternatively, you can download the ZIP file from
 [`https://github.com/symoro/symoro/archive/master.zip`][lk:dlzip]
-4. Run `python setup.py develop` from the correct folder for the very
+
+4. Make sure you have the `python-setuptools` package in your system.
+
+5. Run `python setup.py develop` from the correct folder for the very
 first time. This is so that the python egg-info is set up correctly and
 the relevant folders are included in the `PATH`.
 You can also run `python setup.py install` instead. However, this would
 normally require that you have `sudo` access to the machine and also
 every time you update the source code to the latest version you would
 have to re-run this command.
-5. Now, to use the software, run `symoro-bin`. The script for this
+
+6. Now, to use the software, run `symoro-bin`. The script for this
 symbolic link is present in the `bin/` folder of the source code folder.
-6. In the event you want to try out SYMORO without having to effect
+
+7. In the event you want to try out SYMORO without having to effect
 changes to the `PATH` you can run the `launch.sh` shell script to use
 the software.
 
+
 ## Windows
 
-1. Download and install Python (version >= 2.7 but not 3.*) if needed.
-See https://www.python.org/download for details.
+1. Download and install the required dependencies. See below for the
+links to go about installing the dependencies.
+    + [Python 2.7][lk:pythondl]
+    + [python-setuptools][lk:setuptools] (also known as `easy_install`)
+    + [sympy][lk:sympydl]
+    + [numpy][lk:numpydl]
+    + [wxPython][lk:wxdl]
+    + [PyOpenGl][lk:pyopengldl]
 
-2. Install `easy_install` (also known as `setuptools`) from
-https://pypi.python.org/pypi/setuptools#installation-instructions
+2. See [MSDN][lk:mspath] for details on how to add the relevant Python
+folders to the `PATH` environment variable in Windows.
 
-3. Install wxPython, sympy, numpy and OpenGL (Python port).
-http://www.wxpython.org/download.php#msw
-https://github.com/sympy/sympy/releases ,
-http://docs.sympy.org/latest/install.html
-http://www.scipy.org/scipylib/download.html
+3. Obtain the source code by cloning the repository from <br />
+`git clone https://github.com/symoro/symoro.git`
 
-4. For OpenGL, use easy_install and then run `easy_install PyOpenGL`.
-The other libraries could be installed using easy_install as well I
-suppose.
+4. Alternatively, you can download the ZIP file from
+[`https://github.com/symoro/symoro/archive/master.zip`][lk:dlzip]
 
-5. Finally, clone the SYMORO source code from
-https://github.com/symoro/symoro
-You could also just download the ZIP archive but I suggest cloning since
-it would let you update easily.
-
-6. Run `python setup.py develop` from the correct folder to set up the
+5. Run `python setup.py develop` from the correct folder to set up the
 egg-info.
 
-7. Now you should be able to run the `symoro-bin.py` script to start the
-program.
+6. Now you should be able to run the `symoro-bin.py` script to start the
+program. Please be aware not to use the `symoro-bin` sans file extension
+in Windows as this is a symbolic link for Linux users.
 
 
 ## OS-X
@@ -72,6 +78,13 @@ Please see [README][lk:readme] for contact details.
 
 [lk:git]: http://git-scm.com/
 [lk:dlzip]: https://github.com/symoro/symoro/archive/master.zip
+[lk:pythondl]: https://www.python.org/download
+[lk:setuptools]: https://pypi.python.org/pypi/setuptools#installation-instructions
+[lk:sympydl]: http://docs.sympy.org/latest/install.html
+[lk:numpydl]: http://www.scipy.org/scipylib/download.html
+[lk:wxdl]: http://www.wxpython.org/download.php#msw
+[lk:pyopengl]: https://pypi.python.org/pypi/PyOpenGL
+[lk:mspath]: http://msdn.microsoft.com/en-us/library/office/ee537574(v=office.14).aspx
 [lk:readme]: https://github.com/symoro/symoro/blob/master/README.md
 
 
