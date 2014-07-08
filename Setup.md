@@ -15,10 +15,10 @@ with other versions of `sympy` are yet to be successful.*
 ## Linux
 1. Install the dependencies from your package manager or otherwise.
 
-2. Obtain the source code by cloning the repository from
+2. Obtain the source code by cloning the repository from <br />
 `git clone https://github.com/symoro/symoro.git`
 
-3. Alternatively, you can download the ZIP file from
+3. Alternatively, you can download the ZIP file from <br />
 [`https://github.com/symoro/symoro/archive/master.zip`][lk:dlzip]
 
 4. Make sure you have the `python-setuptools` package in your system.
@@ -56,7 +56,7 @@ folders to the `PATH` environment variable in Windows.
 3. Obtain the source code by cloning the repository from <br />
 `git clone https://github.com/symoro/symoro.git`
 
-4. Alternatively, you can download the ZIP file from
+4. Alternatively, you can download the ZIP file from <br />
 [`https://github.com/symoro/symoro/archive/master.zip`][lk:dlzip]
 
 5. Run `python setup.py develop` from the correct folder to set up the
