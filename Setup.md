@@ -25,11 +25,10 @@ with other versions of `sympy` are yet to be successful.*
 
 5. Run `python setup.py develop` from the correct folder for the very
 first time. This is so that the python egg-info is set up correctly and
-the relevant folders are included in the `PATH`.
-You can also run `python setup.py install` instead. However, this would
-normally require that you have `sudo` access to the machine and also
-every time you update the source code to the latest version you would
-have to re-run this command.
+the relevant folders are included in the `PATH`. You would need `sudo`
+access for this. You can also run `python setup.py install` instead.
+However, this would require you to re-run this command every time you
+update the source code to the latest version.
 
 6. Now, to use the software, run `symoro-bin`. The script for this
 symbolic link is present in the `bin/` folder of the source code folder.
