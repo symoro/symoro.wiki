@@ -8,6 +8,10 @@
 Additionally, you would need [**git**][lk:git] if you want to clone the
 repository.
 
+**Running `python setup.py develop` after downloading the source files
+should automatically install all the dependencies as well. The instructions
+below are for manually installing the dependencies.**
+
 *Regarding the version of `sympy`, please use version `0.7.3`. Testing
 with other versions of `sympy` are yet to be successful.*
 
