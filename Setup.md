@@ -3,7 +3,7 @@
 + sympy (== 0.7.3)
 + numpy (>= 1.6.1)
 + wxPython (>= 2.8.12)
-+ OpenGL (>= 3.0.1b2)
++ PyOpenGL (>= 3.0.1b2)
 
 Additionally, you would need [**git**][lk:git] if you want to clone the
 repository.
@@ -80,8 +80,8 @@ Please see [README][lk:readme] for contact details.
 [lk:pythondl]: https://www.python.org/download
 [lk:setuptools]: https://pypi.python.org/pypi/setuptools#installation-instructions
 [lk:sympydl]: http://docs.sympy.org/latest/install.html
-[lk:numpydl]: http://www.scipy.org/scipylib/download.html
-[lk:wxdl]: http://www.wxpython.org/download.php#msw
+[lk:numpydl]: https://pypi.python.org/pypi/numpy
+[lk:wxdl]: https://pypi.python.org/pypi/wxPython
 [lk:pyopengldl]: https://pypi.python.org/pypi/PyOpenGL
 [lk:mspath]: http://msdn.microsoft.com/en-us/library/office/ee537574(v=office.14).aspx
 [lk:readme]: https://github.com/symoro/symoro/blob/master/README.md
