@@ -1,6 +1,6 @@
 ## Requirements
 + python (>= 2.7, &nbsp;&nbsp; 3.* is not supported)
-+ sympy (== 0.7.3)
++ sympy (>= 0.7.6)
 + numpy (>= 1.6.1)
 + wxPython (>= 2.8.12)
 + PyOpenGL (>= 3.0.1b2)
@@ -71,9 +71,7 @@ in Windows as this is a symbolic link for Linux users.
 
 
 ## OS-X
-None of the developers use OS-X and hence are not able to test SYMORO on
-OS-X. However for setup you could follow the process listed for Linux
-once all the requirements are installed.
+The same requirements for Mac OS. The branch GeometryFix should be used.
 
 ## Questions
 Please see [README][lk:readme] for contact details.
@@ -89,5 +87,4 @@ Please see [README][lk:readme] for contact details.
 [lk:pyopengldl]: https://pypi.python.org/pypi/PyOpenGL
 [lk:mspath]: http://msdn.microsoft.com/en-us/library/office/ee537574(v=office.14).aspx
 [lk:readme]: https://github.com/symoro/symoro/blob/master/README.md
-
 
