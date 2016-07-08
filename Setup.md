@@ -1,6 +1,6 @@
 ## Requirements
 + python (>= 2.7, &nbsp;&nbsp; 3.* is not supported)
-+ sympy (>= 0.7.6)
++ sympy (== 0.7.3) (>= 0.7.6 for OS X)
 + numpy (>= 1.6.1)
 + wxPython (>= 2.8.12)
 + PyOpenGL (>= 3.0.1b2)
@@ -87,4 +87,3 @@ Please see [README][lk:readme] for contact details.
 [lk:pyopengldl]: https://pypi.python.org/pypi/PyOpenGL
 [lk:mspath]: http://msdn.microsoft.com/en-us/library/office/ee537574(v=office.14).aspx
 [lk:readme]: https://github.com/symoro/symoro/blob/master/README.md
-
